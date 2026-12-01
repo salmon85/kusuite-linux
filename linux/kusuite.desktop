@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=KuSuite
+GenericName=MIDI Keyboard Editor
+Comment=Editor for JAMJUM USB-MIDI keyboards
+Exec=kusuite
+Icon=kusuite
+Terminal=false
+Categories=AudioVideo;Audio;Midi;
+Keywords=MIDI;keyboard;JAMJUM;preset;

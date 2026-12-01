@@ -1,0 +1,11 @@
+/* KuSuite stylesheet.
+ *
+ * Everything visual comes from Qt's Fusion style plus the standard dark
+ * palette in theme.cpp. The only rule here is the monospace font used by the
+ * MIDI log, which a palette cannot express.
+ */
+
+QListWidget#logView {
+    font-family: "DejaVu Sans Mono", "Consolas", monospace;
+    font-size: 12px;
+}
